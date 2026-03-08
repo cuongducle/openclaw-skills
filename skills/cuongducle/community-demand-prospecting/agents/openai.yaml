@@ -1,0 +1,4 @@
+interface:
+  display_name: "Community Demand Prospecting"
+  short_description: "Audit products, research markets, draft safe outreach"
+  default_prompt: "Use $community-demand-prospecting to audit my repo or product, research users and competitors, and draft safe community outreach."
